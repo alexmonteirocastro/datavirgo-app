@@ -2,11 +2,10 @@ from typing import cast
 
 from geopy.exc import GeopyError  # type: ignore
 from geopy.geocoders import Nominatim  # type: ignore
-from geopy.geocoders import base
 
 from astro_engine.models import GeoLocation
 
-geolocator = Nominatim(user_agent="data_virgo", timeout=cast(base.object, 30))
+geolocator = Nominatim(user_agent="data_virgo", timeout=cast(object, 30))
 
 
 def get_place_coordinates(location: str) -> GeoLocation:
