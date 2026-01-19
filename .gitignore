@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+bin/
+lib/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mypy Cache
+.mypy_cache/
+
+.python-version
+
+# Streamlit-specific
+.streamlit/config.toml
+! .streamlit/secrets.toml # Optional: keep secrets ignored for safety
+
+# OS generated files
+.DS_Store
+Thumbs.db
